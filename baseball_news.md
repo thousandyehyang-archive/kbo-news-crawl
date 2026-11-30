@@ -1085,3 +1085,5 @@
 | 2026-11-26 06:42:00 | 2026 KBO, MVP는 김도영! | ![Image](images/1795757780604_2026_KBO__MVP는_김도영__image.jpg) |
 | 2026-11-29 04:12:00 | 이러다 두산서 제2의 나균안 탄생? 147km 강속구에 모두 깜짝 놀랐다 | ![Image](images/1795925633075_이러다_두산서_제2의_나균안_탄생___image.jpg) |
 | 2026-11-29 01:21:00 | [오피셜] KBO 아쿼 5호 계약 드디어 떴다! 'NPB 25승 경력' 日 153㎞ 우완... | ![Image](images/1795925635640__오피셜__KBO_아쿼_5호_계약_드_image.jpg) |
+| 2026-11-30 04:45:00 | '와' 한화 이글스 16승 투수 품었는데…日 113홈런 거포까지 영입 확정!... | ![Image](images/1796014060787__와__한화_이글스_16승_투수_품었_image.jpg) |
+| 2026-11-30 00:49:00 | Clock ticking on posted KBO star Roh Si-hwan to land MLB deal | ![Image](images/1796014063250_Clock_ticking_on_pos_image.png) |
