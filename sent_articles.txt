@@ -1080,3 +1080,5 @@ https://m.sports.naver.com/kbaseball/article/477/0000641411
 https://m.sports.naver.com/kbaseball/article/108/0003490900
 https://m.sports.naver.com/wbaseball/article/311/0002085390
 https://n.news.naver.com/mnews/article/001/0016470431
+https://www.idaegu.co.kr/news/articleView.html
+https://m.sports.naver.com/kbaseball/article/011/0004688163
