@@ -1089,3 +1089,5 @@
 | 2026-11-30 00:49:00 | Clock ticking on posted KBO star Roh Si-hwan to land MLB deal | ![Image](images/1796014063250_Clock_ticking_on_pos_image.png) |
 | 2026-12-01 12:34:00 | 야구 '스트라이크존' 줄어들까...ABS 조정안, 내년 KBO에 전달 | ![Image](images/1796128625802_야구__스트라이크존__줄어들까___A_image.jpg) |
 | 2026-12-01 07:04:00 | KBO 현역 선수들이 뽑은 최고 선수는? | ![Image](images/1796128628971_KBO_현역_선수들이_뽑은_최고_선수_image.jpg) |
+| 2026-12-02 18:13:00 | &quot;미국 선수들도 싫어한다&quot; 맛 없는 마이너리그 밥에 강제 다이어트, 고... | ![Image](images/1796237344480__quot_미국_선수들도_싫어한다_q_image.jpg) |
+| 2026-12-02 02:54:00 | KBO, 윈터미팅 개최…MLB 등 전문가 초빙 강연 | ![Image](images/1796237346284_KBO__윈터미팅_개최_MLB_등_전_image.jpg) |
