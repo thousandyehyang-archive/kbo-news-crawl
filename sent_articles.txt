@@ -1108,3 +1108,5 @@ https://n.news.naver.com/mnews/article/001/0016501162
 https://m.sports.naver.com/kbaseball/article/014/0005620459
 https://m.sports.naver.com/kbaseball/article/109/0005654568
 https://m.sports.naver.com/kbaseball/article/003/0014389684
+https://n.news.naver.com/mnews/article/657/0000058672
+https://m.sports.naver.com/kbaseball/article/003/0014391012
