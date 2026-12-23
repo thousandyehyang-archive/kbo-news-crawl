@@ -1123,3 +1123,5 @@
 | 2026-12-21 00:20:00 | 9 free agents remain unsigned in KBO as Christmas nears | ![Image](images/1797821619910_9_free_agents_remain_image.jpg) |
 | 2026-12-22 04:10:00 | “그럼 김기연은?” 이 한 마디에 판은 커졌고…일주일 전 시작된 부산... | ![Image](images/1797914265027__그럼_김기연은___이_한_마디에_판_image.jpg) |
 | 2026-12-21 05:47:00 | 시민구단 울산 웨일즈, 창단 첫 KBO 구단 이적 성사 | ![Image](images/1797914267860_시민구단_울산_웨일즈__창단_첫_KB_image.jpg) |
+| 2026-12-23 03:46:00 | &quot;MLB 떠나 KBO리그로&quot; WBC서 한국 상대 홈런 친 페어차일드 한화행, 일본... | ![Image](images/1797997790288__quot_MLB_떠나_KBO리그로__image.jpg) |
+| 2026-12-23 01:44:00 | 8년 308억, 4년 195억, 일본보다 더 비싼 KBO 선수 연봉 | ![Image](images/1797997793193_8년_308억__4년_195억__일본_image.jpg) |
