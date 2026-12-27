@@ -1122,3 +1122,5 @@ https://m.sports.naver.com/kbaseball/article/445/0000500918
 https://www.bntnews.co.kr/article/view/bnt202612240004
 https://m.entertain.naver.com/article/421/0009365546
 https://m.sports.naver.com/kbaseball/article/022/0004185654
+https://m.sports.naver.com/wbaseball/article/117/0004136320
+https://m.sports.naver.com/wbaseball/article/109/0005658475
