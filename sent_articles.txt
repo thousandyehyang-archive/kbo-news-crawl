@@ -1132,3 +1132,5 @@ https://m.sports.naver.com/kbaseball/article/003/0014414817
 https://n.news.naver.com/mnews/article/032/0003492073
 https://m.sports.naver.com/kbaseball/article/003/0014416757
 https://m.sports.naver.com/kbaseball/article/421/0009375931
+https://m.sports.naver.com/kbaseball/article/139/0002258116
+https://m.sports.naver.com/kbaseball/article/053/0000064321
